@@ -1,0 +1,160 @@
+<!-- Openai Chatgpt generated-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSS display — usage ranking cheat sheet</title>
+  <link rel="stylesheet" href="/css/display-cheatsheet.css" />
+  <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+  <nav class="navbar">
+  <div class="nav-container">
+      <a href="/index.html" class="nav-home">🏠 Home</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+      <li><a href="/html/block.html">Block</a></li>
+      <li><a href="/html/inline.html">Inline</a></li>
+      <li><a href="/html/inline-block.html">Inline-block</a></li>
+      <li><a href="/html/flex.html">Flex</a></li>
+      <li><a href="/html/display-ranking.html">All values</a></li>
+      </ul>
+  </div>
+  </nav>
+  <main class="wrap">
+    <header class="page-header">
+      <h1>CSS <code>display</code> — Usage Ranking</h1>
+      <p class="sub">Most used → least used, with quick notes.</p>
+    </header>
+
+    <section aria-labelledby="tbl-title">
+      <h2 id="tbl-title" class="sr-only">Ranked list of display values</h2>
+      <div class="card">
+        <table class="rank-table">
+          <caption>Practical ranking of <code>display</code> values</caption>
+          <thead>
+            <tr>
+              <th scope="col">Rank</th>
+              <th scope="col"><code>display</code> value</th>
+              <th scope="col">Typical use / function</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Rank">1</td>
+              <td data-label="Value"><code>block</code></td>
+              <td data-label="Use">Default for structural elements; starts new line, fills width.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">2</td>
+              <td data-label="Value"><code>inline</code></td>
+              <td data-label="Use">Text-level elements; flows within a line.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">3</td>
+              <td data-label="Value"><code>flex</code></td>
+              <td data-label="Use">Modern one-dimensional layout; flexible rows/columns.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">4</td>
+              <td data-label="Value"><code>inline-block</code></td>
+              <td data-label="Use">Inline flow, but width/height apply (buttons, chips, nav).</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">5</td>
+              <td data-label="Value"><code>none</code></td>
+              <td data-label="Use">Completely hides element (no layout space).</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">6</td>
+              <td data-label="Value"><code>grid</code></td>
+              <td data-label="Use">Two-dimensional layout; rows and columns.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">7</td>
+              <td data-label="Value"><code>inline-flex</code></td>
+              <td data-label="Use">Inline-level flex container for small inline components.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">8</td>
+              <td data-label="Value"><code>contents</code></td>
+              <td data-label="Use">Removes wrapper box; keeps children in normal flow.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">9</td>
+              <td data-label="Value"><code>list-item</code></td>
+              <td data-label="Use">Generates a list marker; default for <code>&lt;li&gt;</code>.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">10</td>
+              <td data-label="Value"><code>table</code></td>
+              <td data-label="Use">Behaves like HTML table for its children.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">11</td>
+              <td data-label="Value"><code>inline-table</code></td>
+              <td data-label="Use">Inline-level table.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">12</td>
+              <td data-label="Value"><code>table-row</code></td>
+              <td data-label="Use">Emulates <code>&lt;tr&gt;</code>.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">13</td>
+              <td data-label="Value"><code>table-cell</code></td>
+              <td data-label="Use">Emulates <code>&lt;td&gt;</code>/<code>&lt;th&gt;</code>.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">14</td>
+              <td data-label="Value"><code>table-row-group</code></td>
+              <td data-label="Use">Emulates <code>&lt;tbody&gt;</code>.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">15</td>
+              <td data-label="Value"><code>table-header-group</code></td>
+              <td data-label="Use">Emulates <code>&lt;thead&gt;</code>.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">16</td>
+              <td data-label="Value"><code>table-footer-group</code></td>
+              <td data-label="Use">Emulates <code>&lt;tfoot&gt;</code>.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">17</td>
+              <td data-label="Value"><code>table-column</code></td>
+              <td data-label="Use">Emulates <code>&lt;col&gt;</code>.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">18</td>
+              <td data-label="Value"><code>table-column-group</code></td>
+              <td data-label="Use">Emulates <code>&lt;colgroup&gt;</code>.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">19</td>
+              <td data-label="Value"><code>table-caption</code></td>
+              <td data-label="Use">Emulates <code>&lt;caption&gt;</code>.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">20</td>
+              <td data-label="Value"><code>run-in</code></td>
+              <td data-label="Use">Experimental/inconsistent; generally avoid.</td>
+            </tr>
+            <tr>
+              <td data-label="Rank">21</td>
+              <td data-label="Value"><code>initial</code>, <code>inherit</code>, <code>unset</code>, <code>revert</code></td>
+              <td data-label="Use">Meta values (resets/inheritance), not layout modes.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="note">
+        Tip: In everyday work, you’ll mostly use <strong>block, inline, flex, inline-block, none, grid, inline-flex, contents, list-item</strong>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>

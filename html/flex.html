@@ -1,0 +1,94 @@
+<!-- Openai Chatgpt generated-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Display: flex</title>
+  <link rel="stylesheet" href="/css/flex.css" />
+  <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/index.html" class="nav-home">🏠 Home</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+            <li><a href="/html/block.html">Block</a></li>
+            <li><a href="/html/inline.html">Inline</a></li>
+            <li><a href="/html/inline-block.html">Inline-block</a></li>
+            <li><a href="/html/flex.html">Flex</a></li>
+            <li><a href="/html/display-ranking.html">All values</a></li>
+            </ul>
+        </div>
+    </nav>
+  <main class="wrap">
+    <header>
+      <h1>Display: <code>flex</code></h1>
+      <p class="intro">
+        A flex container lays out children along a main axis with powerful alignment
+        and spacing controls (no floats needed).
+      </p>
+    </header>
+
+    <!-- 1) Basic row -->
+    <section class="example">
+      <h2>Row with gap (default direction)</h2>
+      <div class="card">
+        <div class="flex row gap">
+          <div class="item one">1</div>
+          <div class="item two">2</div>
+          <div class="item three">3</div>
+        </div>
+      </div>
+      <p class="explain">
+        <code>display: flex</code> + <code>gap</code> -> arranges items in a row with spacing.
+      </p>
+    </section>
+
+    <!-- 2) Justify & Align -->
+    <section class="example">
+      <h2>Centering on both axes</h2>
+      <div class="card tall">
+        <div class="flex center">
+          <div class="item one">A</div>
+          <div class="item two">B</div>
+          <div class="item three">C</div>
+        </div>
+      </div>
+      <p class="explain">
+        <code>justify-content: center</code> and <code>align-items: center</code>
+        -> center children horizontally and vertically.
+      </p>
+    </section>
+
+    <!-- 3) Column + wrap -->
+    <section class="example">
+      <h2>Column and wrapping</h2>
+      <div class="card">
+        <div class="flex column">
+          <div class="row-label">Column</div>
+          <div class="flex column gap">
+            <div class="item one">X</div>
+            <div class="item two">Y</div>
+            <div class="item three">Z</div>
+          </div>
+        </div>
+
+        <hr class="sep" />
+
+        <div class="flex wrap gap">
+          <div class="item one">1</div><div class="item two">2</div><div class="item three">3</div>
+          <div class="item one">4</div><div class="item two">5</div><div class="item three">6</div>
+          <div class="item one">7</div><div class="item two">8</div><div class="item three">9</div>
+        </div>
+      </div>
+      <p class="explain">
+        <code>flex-direction: column</code> -> stacks items vertically.  
+        <code>flex-wrap: wrap</code> -> lets items flow to new lines when space runs out.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
